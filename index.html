@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Reparatur von Fitnessgeräten in Lyss | Maradics Fitness-Service (Entwurf)</title>
+<meta name="description" content="Service, Reparatur, Montage und Wartung von Fitnessgeräten und Physiogeräten. Telefon 076 404 02 34.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"Maradics Fitness-Service","telephone":"+41764040234","address":{"@type":"PostalAddress","streetAddress":"Bernstrasse 18","postalCode":"3250","addressLocality":"Lyss","addressCountry":"CH"}}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;-webkit-text-size-adjust:100%}h1,h2,h3,p{margin:0}a{color:inherit}button{font:inherit;color:inherit;cursor:pointer}svg{display:block;max-width:100%}
+a[href^="tel"]{white-space:nowrap}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+.entwurf{background:#fff3a8;color:#3a3200;font:14px/1.4 system-ui,sans-serif;padding:8px 16px;text-align:center}
+.gelb{background:#fff3a8;color:#3a3200;padding:10px 14px;font-size:1rem;line-height:1.5}
+summary{cursor:pointer;min-height:44px;display:flex;align-items:center}summary::before{content:"+";width:1.4em}details[open] summary::before{content:"–"}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<style>
+body{background:#17191c;color:#f1f1ec;font:18px/1.5 Bahnschrift,"DIN Alternate","Arial Narrow",sans-serif}
+.oben{padding:22px 5vw 0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 20px}
+h1{font-size:clamp(3.2rem,12vw,9.5rem);line-height:.9;padding:5vh 5vw 4vh;letter-spacing:-.02em}
+.turm{display:grid;gap:0;padding:0 5vw}@media(min-width:900px){.turm{grid-template-columns:minmax(380px,5fr) 6fr;gap:5vw}}
+.platten{border-left:10px solid #8b9198;border-right:10px solid #8b9198;padding:0 6px}
+.platten button{position:relative;display:flex;align-items:center;justify-content:space-between;width:100%;min-height:68px;margin:0 0 5px;padding:0 20px;background:#33383d;border:0;font-size:1.35rem;text-align:left;transition:transform .25s,background .25s}
+.platten button::after{content:"";width:22px;height:22px;border-radius:50%;background:#17191c}
+.platten button[aria-pressed=true]{background:#d8f043;color:#17191c;transform:translateX(6px)}.platten button[aria-pressed=true]::after{box-shadow:20px 0 0 -7px #e23c2e;background:#e23c2e}
+.sagt{padding:26px 0;min-height:250px}.sagt h2{font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;margin-bottom:12px}.sagt p{font-size:1.2rem;max-width:34ch}
+.ruf{display:inline-block;margin-top:22px;background:#d8f043;color:#17191c;padding:17px 28px;font-size:1.35rem;text-decoration:none}
+.unten{background:#d8f043;color:#17191c;margin-top:8vh;padding:7vh 5vw;display:grid;gap:26px}@media(min-width:800px){.unten{grid-template-columns:1fr 1fr}}.unten h2{font-size:2.2rem;line-height:1.1}
+.fuss{padding:20px 5vw 40px}
+</style></head><body><div class="entwurf"><b>Unverbindlicher Entwurf.</b> Dies ist nicht die offizielle Website von Maradics Fitness-Service.</div>
+<div class="oben"><span>Maradics Fitness-Service, Lyss</span><a href="tel:+41764040234">076 404 02 34</a></div>
+<h1>Welches Gerät streikt?</h1>
+<main class="turm"><div class="platten" role="group" aria-label="Gerät wählen"><button>Laufband</button><button>Velo und Crosstrainer</button><button>Kraftgerät</button><button>Polster</button><button>Physiogerät</button><button>Neues Gerät montieren</button></div>
+<div class="sagt" aria-live="polite"><h2 id="h"></h2><p id="p"></p><a class="ruf" href="tel:+41764040234">Jetzt anrufen</a></div></main>
+<section class="unten"><h2>Service, Reparatur, Montage und Wartung</h2><div><p>Für Fitnessgeräte und physiotherapeutische Geräte. Auch Polsterarbeiten gehören dazu.</p><p style="margin:14px 0"><a href="https://www.google.com/maps/dir/?api=1&destination=Bernstrasse%2018%2C%203250%20Lyss">Bernstrasse 18, 3250 Lyss</a></p><p class="gelb"><b>Noch zu bestätigen:</b> die Gerätetypen, Marken und Ihr Einsatzgebiet.</p></div></section>
+<script>
+const D=[['Das Band ruckelt oder stoppt?','Sagen Sie am Telefon Marke und Modell und ob eine Fehlermeldung erscheint.'],['Es knackt oder tritt ins Leere?','Sagen Sie, wann das Geräusch kommt: bei jedem Tritt oder nur unter Last.'],['Das Seil ist ausgefranst?','Bitte nicht mehr benutzen. Ein Foto vom Seil und vom Typenschild hilft weiter.'],['Der Bezug ist gerissen?','Messen Sie das Polster aus und zählen Sie, wie viele Stücke es sind.'],['Ein Gerät in der Praxis fällt aus?','Sagen Sie, welches Gerät es ist und bis wann Sie es wieder brauchen.'],['Es steht noch im Karton?','Sagen Sie, welches Modell es ist und in welches Stockwerk es kommt.']];
+const b=[...document.querySelectorAll('.platten button')];function w(i){b.forEach((x,k)=>x.setAttribute('aria-pressed',k==i));h.textContent=D[i][0];p.textContent=D[i][1]}const h=document.getElementById('h'),p=document.getElementById('p');b.forEach((x,i)=>x.onclick=()=>w(i));w(0);
+</script>
+<footer class="fuss">
+<details><summary>Impressum</summary><p>Maradics Fitness-Service, Bernstrasse 18, 3250 Lyss. Telefon 076 404 02 34.<br>Entwurf von Rouven Kohler, nicht im Auftrag des Betriebs erstellt.</p></details>
+<details><summary>Datenschutz</summary><p>Diese Seite setzt keine Cookies und lädt nichts von Dritten. Der Entwurf liegt bei GitHub, dort wird beim Aufruf die IP-Adresse verarbeitet.</p></details>
+</footer>
+</body>
+</html>
